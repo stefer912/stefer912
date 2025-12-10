@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Olá! Eu sou a Stéphanie
 
-<!--
-**stefer912/stefer912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedora Front-End em crescimento  
+✨ Explorando IA aplicada ao Front-End  
+📚 Atualmente estudando: JavaScript, React e APIs com IA  
+🚀 Criando projetos práticos e evoluindo todos os dias  
 
-Here are some ideas to get you started:
+## 🔧 Tecnologias
+HTML • CSS • JavaScript • React • Git • APIs • Ferramentas de IA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em Destaque
+- Landing Page Responsiva  
+- Calculadora JS  
+- To-Do List com LocalStorage  
+- App Previsão do Tempo (API)  
+- Chat com API de IA  
+
+## 📫 Contato
+LinkedIn: https://www.linkedin.com/in/st%C3%A9phanie-fernandes-970b1912b/
+Email:ssfernandes912@gmail.com
